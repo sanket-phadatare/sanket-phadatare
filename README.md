@@ -1,7 +1,7 @@
 # Hi there 👋, I'm Sanket Phadatare
 
 ## 🚀 About Me
-I’m an *innovative and performance-driven Full Stack Developer* with 3+ years of experience building *scalable web applications* using *C#, .NET Core, MVC5, Entity Framework, ADO.NET, and SQL Server*.  
+I’m an *innovative and performance-driven Full Stack Developer* with 1.5+ years of experience building *scalable web applications* using *C#, .NET Core, MVC5, Entity Framework, ADO.NET, and SQL Server*.  
 I specialize in *Angular* for frontend development, creating dynamic, responsive interfaces, and integrating seamlessly with backend APIs.  
 
 ---
@@ -49,4 +49,4 @@ Git, GitHub, RESTful APIs, Task Automation, Performance Optimization
 ---
 
 ## 📫 Connect with Me
-- [LinkedIn](https://www.linkedin.com/in/sanket-phadatare-282727213/)
+- [LinkedIn]((https://www.linkedin.com/in/sanketphadatare/)
